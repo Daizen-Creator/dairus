@@ -1,0 +1,1 @@
+function e(e,t,n){let[r,i,a]=e.split(`-`).map(Number),o=n&&n>=1&&n<=31?n:a;if(t===`SEMANAL`)return new Date(Date.UTC(r,i-1,a+7)).toISOString().slice(0,10);let s=t===`ANUAL`?12:+(t===`MENSAL`);if(!s)return null;let c=new Date(Date.UTC(r,i-1+s+1,0)).getUTCDate();return new Date(Date.UTC(r,i-1+s,Math.min(o,c))).toISOString().slice(0,10)}export{e as t};

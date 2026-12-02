@@ -1,0 +1,3 @@
+import{r as e}from"./core-C6U9l9cc.js";import{t}from"./extras-B0nfsJfw.js";import{vt as n}from"./index-v_m4QKm6.js";function r(e){let t=String(e);return/[";\n\r]/.test(t)?`"${t.replace(/"/g,`""`)}"`:t}function i(e,t){return`﻿`+[e,...t].map(e=>e.map(r).join(`;`)).join(`\r
+`)+`\r
+`}async function a(e,r,a){let o=n();return t.salvarExportacao(`${e}-${o}.csv`,i(r,a))}var o=e=>(e/100).toFixed(2).replace(`.`,`,`),s=(e,t=`TEXTO`,n)=>({titulo:e,formato:t,largura:n});async function c(t,r){let i=n();return e(`exportar_xlsx`,{nomeArquivo:`${t}-${i}.xlsx`,abas:r})}export{o as i,a as n,c as r,s as t};

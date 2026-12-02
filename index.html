@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./dairus.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dairus — demonstração</title>
+    <script>
+      // Demo pública: sem login e sem chave de IA. Dados de exemplo ficam só neste navegador.
+      window.__SEM_CHAVE__ = true;
+    </script>
+    <script src="./mock-tauri.js"></script>
+    <script>
+      (function () {
+        try {
+          var s = JSON.parse(localStorage.getItem("dairus-sessao") || "null");
+          if (s && s.user) {
+            s.user.email = "visitante@demo.dairus";
+            s.user.user_metadata = { full_name: "Visitante Demo" };
+            localStorage.setItem("dairus-sessao", JSON.stringify(s));
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-v_m4QKm6.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-hePW80VL.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-Cvdyeg_0.js">
+    <link rel="modulepreload" crossorigin href="./assets/Button-_Vw2Jejj.js">
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-BaNbYf_w.js">
+    <link rel="modulepreload" crossorigin href="./assets/wallet-cards-ChcWU46y.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-C6U9l9cc.js">
+    <link rel="modulepreload" crossorigin href="./assets/armazenamento-CQf_Nai9.js">
+    <link rel="modulepreload" crossorigin href="./assets/preferenciasConta-DfPXXaB-.js">
+    <link rel="modulepreload" crossorigin href="./assets/arrow-down-up-Ci_Tasu7.js">
+    <link rel="modulepreload" crossorigin href="./assets/building-complex-Dz1SGjO-.js">
+    <link rel="modulepreload" crossorigin href="./assets/calculator-B-EpQcDR.js">
+    <link rel="modulepreload" crossorigin href="./assets/chart-candlestick-DA8TUAav.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-kkgycRwS.js">
+    <link rel="modulepreload" crossorigin href="./assets/supabase-DwDPBe_C.js">
+    <link rel="modulepreload" crossorigin href="./assets/extras-B0nfsJfw.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-Cg0bSsUW.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
