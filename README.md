@@ -2,6 +2,8 @@
 
 Sistema financeiro pessoal para Windows, feito com **Tauri 2 + Rust + React/TypeScript**. Cada conta tem o seu próprio banco **SQLite**, guardado **no seu computador**, com contabilidade de partidas dobradas (débitos = créditos em todo lançamento, valores sempre em centavos inteiros). Você entra com a **conta Google** (login pelo Supabase); depois de entrar uma vez, o app abre e funciona sem internet. A internet só é usada para o login, para a **sincronização e o backup na nuvem** (opcionais, ficam na sua conta no Supabase), para a IA (Gemini, com a sua chave), para cotações e para as atualizações do app.
 
+> 🌐 **[Abrir a demo online](https://daizen-creator.github.io/dairus/)** — o Dairus no navegador, já com uma conta de exemplo: sem login do Google, sem chave de IA e sem instalar nada. Os dados são fictícios e ficam só no seu navegador.
+
 ## O que tem
 
 - **Dashboard** (Início) personalizável: grade livre de widgets, vários layouts salvos, gráfico configurável, saúde financeira, alertas, lançamento rápido, fluxo de caixa e calendário.
